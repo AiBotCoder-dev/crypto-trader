@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 12:48:05",
+ "generated_at": "2026-12-21 21:35:19",
  "exchange": "kraken",
  "timeframe": "1d",
  "strategy": "RegimeHold (200-day EMA, +2%/-3% bands, no profit caps)",
@@ -17,168 +17,168 @@
  "signals": [
   {
    "pair": "AAVE/USD",
-   "price": 92.97,
+   "price": 91.25,
    "ema200": 112.751219,
    "regime": "bear",
    "holding": false,
    "entry_level": 115.006244,
    "exit_level": 109.368683,
    "stop_level": null,
-   "distance_pct": 23.7
+   "distance_pct": 26.03
   },
   {
    "pair": "ADA/USD",
-   "price": 0.127061,
+   "price": 0.124604,
    "ema200": 0.191144,
    "regime": "bear",
    "holding": false,
    "entry_level": 0.194967,
    "exit_level": 0.18541,
    "stop_level": null,
-   "distance_pct": 53.44
+   "distance_pct": 56.47
   },
   {
    "pair": "ATOM/USD",
-   "price": 0.9145,
+   "price": 0.8975,
    "ema200": 1.485871,
    "regime": "bear",
    "holding": false,
    "entry_level": 1.515588,
    "exit_level": 1.441295,
    "stop_level": null,
-   "distance_pct": 65.73
+   "distance_pct": 68.87
   },
   {
    "pair": "AVAX/USD",
-   "price": 5.784,
+   "price": 5.71,
    "ema200": 7.818205,
    "regime": "bear",
    "holding": false,
    "entry_level": 7.97457,
    "exit_level": 7.583659,
    "stop_level": null,
-   "distance_pct": 37.87
+   "distance_pct": 39.66
   },
   {
    "pair": "BCH/USD",
-   "price": 174.26,
+   "price": 173.88,
    "ema200": 262.443912,
    "regime": "bear",
    "holding": false,
    "entry_level": 267.69279,
    "exit_level": 254.570594,
    "stop_level": null,
-   "distance_pct": 53.62
+   "distance_pct": 53.95
   },
   {
    "pair": "BTC/USD",
-   "price": 45104.0,
+   "price": 44806.7,
    "ema200": 67992.147258,
    "regime": "bear",
    "holding": false,
    "entry_level": 69351.990203,
    "exit_level": 65952.38284,
    "stop_level": null,
-   "distance_pct": 53.76
+   "distance_pct": 54.78
   },
   {
    "pair": "DOGE/USD",
-   "price": 0.04775,
+   "price": 0.047394,
    "ema200": 0.074236,
    "regime": "bear",
    "holding": false,
    "entry_level": 0.075721,
    "exit_level": 0.072009,
    "stop_level": null,
-   "distance_pct": 58.58
+   "distance_pct": 59.77
   },
   {
    "pair": "DOT/USD",
-   "price": 0.558,
+   "price": 0.5493,
    "ema200": 0.928226,
    "regime": "bear",
    "holding": false,
    "entry_level": 0.946791,
    "exit_level": 0.900379,
    "stop_level": null,
-   "distance_pct": 69.68
+   "distance_pct": 72.36
   },
   {
    "pair": "ETH/USD",
-   "price": 1490.17,
+   "price": 1472.57,
    "ema200": 2025.463064,
    "regime": "bear",
    "holding": false,
    "entry_level": 2065.972325,
    "exit_level": 1964.699172,
    "stop_level": null,
-   "distance_pct": 38.64
+   "distance_pct": 40.3
   },
   {
    "pair": "FIL/USD",
-   "price": 0.4362,
+   "price": 0.4453,
    "ema200": 0.762584,
    "regime": "bear",
    "holding": false,
    "entry_level": 0.777836,
    "exit_level": 0.739707,
    "stop_level": null,
-   "distance_pct": 78.32
+   "distance_pct": 74.68
   },
   {
    "pair": "LINK/USD",
-   "price": 7.69964,
+   "price": 7.62812,
    "ema200": 9.863286,
    "regime": "bear",
    "holding": false,
    "entry_level": 10.060552,
    "exit_level": 9.567387,
    "stop_level": null,
-   "distance_pct": 30.66
+   "distance_pct": 31.89
   },
   {
    "pair": "LTC/USD",
-   "price": 41.49,
+   "price": 41.7,
    "ema200": 50.017215,
    "regime": "bear",
    "holding": false,
    "entry_level": 51.017559,
    "exit_level": 48.516698,
    "stop_level": null,
-   "distance_pct": 22.96
+   "distance_pct": 22.34
   },
   {
    "pair": "SOL/USD",
-   "price": 57.71,
+   "price": 57.29,
    "ema200": 84.263422,
    "regime": "bear",
    "holding": false,
    "entry_level": 85.94869,
    "exit_level": 81.735519,
    "stop_level": null,
-   "distance_pct": 48.93
+   "distance_pct": 50.02
   },
   {
    "pair": "UNI/USD",
-   "price": 4.3581,
+   "price": 4.2767,
    "ema200": 5.235189,
    "regime": "bear",
    "holding": false,
    "entry_level": 5.339893,
    "exit_level": 5.078133,
    "stop_level": null,
-   "distance_pct": 22.53
+   "distance_pct": 24.86
   },
   {
    "pair": "XRP/USD",
-   "price": 0.75629,
+   "price": 0.74789,
    "ema200": 1.156158,
    "regime": "bear",
    "holding": false,
    "entry_level": 1.179281,
    "exit_level": 1.121473,
    "stop_level": null,
-   "distance_pct": 55.93
+   "distance_pct": 57.68
   }
  ],
  "open_trades": [],
@@ -6007,6 +6007,10 @@
   },
   {
    "t": "2026-12-21 12:48:05",
+   "equity": 8742.23
+  },
+  {
+   "t": "2026-12-21 21:35:19",
    "equity": 8742.23
   }
  ]
